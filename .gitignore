@@ -9,8 +9,11 @@ myenv/
 venv/
 env/
 
-# Cached FAISS vector indices
+# Cached FAISS vector indices & local SQLite databases
 .indices/
+*.db
+*.db-shm
+*.db-wal
 
 # Python cache
 __pycache__/
